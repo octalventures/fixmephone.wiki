@@ -8,15 +8,15 @@ _This is a root fix and will not work without it!_
 2. We are not responsible for any damages, loss of data, etc. incurred from misuse, failure, or any other unexpected cause.
 
 ### Credits:
-★ zenforic (Jason) - Tech Wolves Co-founder ★
+★ [zenforic (Jason) - Tech Wolves Co-founder](http://zenforic.com) ★
 
 Lead Developer & Project Manager
 
-★ Timberwolf (Patrick) - Tech Wolves Founder ★
+★ [Timberwolf (Patrick) - Tech Wolves Founder](https://techwolves.us/) ★
 
 Designer & Bash Developer
 
-★ Jonathan Mergy ★
+★ [Jonathan Mergy](http://mergy.org) ★
 
  [Insufficient Storage (Fix 1)](http://mergy.org/2014/05/fixing-false-insufficient-storage-available-errors-on-android/)
 
